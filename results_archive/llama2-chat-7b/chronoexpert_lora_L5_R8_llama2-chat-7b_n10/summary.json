@@ -1,0 +1,33 @@
+{
+  "experiment": "chronoexpert_lora_L5_R8_llama2-chat-7b_n10",
+  "results": {
+    "after": {
+      "accuracy": 1.0,
+      "correct": 1,
+      "total": 100
+    },
+    "simple_entity": {
+      "accuracy": 31.16,
+      "correct": 43,
+      "total": 138
+    },
+    "simple_time": {
+      "accuracy": 77.54,
+      "correct": 107,
+      "total": 138
+    },
+    "before": {
+      "accuracy": 1.02,
+      "correct": 1,
+      "total": 98
+    },
+    "current": {
+      "accuracy": 82.5,
+      "correct": 33,
+      "total": 40
+    }
+  },
+  "total_time_seconds": 905.5,
+  "n_shards": 2,
+  "timestamp": "2026-03-30T18:45:04.615098"
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "case_idx": 0,
+    "subject": "Aghvan Mkrtchyan",
+    "n_edits": 3,
+    "edit_time": 36.54,
+    "eval_time": 6.22,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 4
+      },
+      "after": {
+        "correct": 0,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 2,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 5,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 1,
+    "subject": "Frank Barson",
+    "n_edits": 6,
+    "edit_time": 64.5,
+    "eval_time": 12.11,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 10
+      },
+      "after": {
+        "correct": 0,
+        "total": 10
+      },
+      "simple_entity": {
+        "correct": 4,
+        "total": 12
+      },
+      "simple_time": {
+        "correct": 12,
+        "total": 12
+      }
+    }
+  },
+  {
+    "case_idx": 2,
+    "subject": "Danielle Murphy",
+    "n_edits": 2,
+    "edit_time": 21.39,
+    "eval_time": 5.11,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 2
+      },
+      "after": {
+        "correct": 0,
+        "total": 2
+      },
+      "simple_entity": {
+        "correct": 2,
+        "total": 4
+      },
+      "simple_time": {
+        "correct": 3,
+        "total": 4
+      }
+    }
+  },
+  {
+    "case_idx": 3,
+    "subject": "Hussein El Sayed",
+    "n_edits": 4,
+    "edit_time": 42.98,
+    "eval_time": 8.16,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 6
+      },
+      "after": {
+        "correct": 0,
+        "total": 6
+      },
+      "simple_entity": {
+        "correct": 2,
+        "total": 8
+      },
+      "simple_time": {
+        "correct": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "case_idx": 4,
+    "subject": "Steve Howey (footballer)",
+    "n_edits": 4,
+    "edit_time": 42.73,
+    "eval_time": 8.6,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 6
+      },
+      "after": {
+        "correct": 0,
+        "total": 6
+      },
+      "simple_entity": {
+        "correct": 4,
+        "total": 8
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 8
+      }
+    }
+  },
+  {
+    "case_idx": 5,
+    "subject": "Stéphane Bruey",
+    "n_edits": 3,
+    "edit_time": 32.49,
+    "eval_time": 7.69,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 1,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 4
+      },
+      "after": {
+        "correct": 0,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 4,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 6,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "n_edits": 2,
+    "edit_time": 21.31,
+    "eval_time": 3.7,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 2
+      },
+      "after": {
+        "correct": 0,
+        "total": 2
+      },
+      "simple_entity": {
+        "correct": 0,
+        "total": 4
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 4
+      }
+    }
+  },
+  {
+    "case_idx": 7,
+    "subject": "Rahul Bheke",
+    "n_edits": 3,
+    "edit_time": 32.17,
+    "eval_time": 7.13,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 4
+      },
+      "after": {
+        "correct": 0,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 4,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 6,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 8,
+    "subject": "Chris Wondolowski",
+    "n_edits": 2,
+    "edit_time": 21.34,
+    "eval_time": 4.76,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 1,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 2
+      },
+      "after": {
+        "correct": 0,
+        "total": 2
+      },
+      "simple_entity": {
+        "correct": 2,
+        "total": 4
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 4
+      }
+    }
+  },
+  {
+    "case_idx": 9,
+    "subject": "Genaro Snijders",
+    "n_edits": 6,
+    "edit_time": 64.21,
+    "eval_time": 13.59,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 10
+      },
+      "after": {
+        "correct": 0,
+        "total": 10
+      },
+      "simple_entity": {
+        "correct": 0,
+        "total": 12
+      },
+      "simple_time": {
+        "correct": 9,
+        "total": 12
+      }
+    }
+  }
+]

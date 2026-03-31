@@ -1,0 +1,27 @@
+# 模型权重和数据集
+/models/
+/dataset/
+*.bin
+*.pth
+*.pt
+*.safetensors
+*.gguf
+
+# 实验结果和日志
+/results/
+*.log
+*.pid
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE 和环境
+.idea/
+.vscode/
+venv/
+env/
+.env
+.venv

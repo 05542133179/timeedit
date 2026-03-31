@@ -1,0 +1,19 @@
+{
+  "best_val_accuracy": 88.25379000561482,
+  "epochs": 3,
+  "config": {
+    "model_name": "models/deberta-v3-base",
+    "train_data": "train/router_mc_train.json",
+    "val_data": "train/router_mc_val.json",
+    "output_dir": "router_model",
+    "epochs": 3,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "lr": 2e-05,
+    "max_length": 128,
+    "max_candidates": 14,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 42
+  }
+}

@@ -1,0 +1,281 @@
+[
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for after AEK Athens F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Greece.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Angelos Komvolidis joined following his time at AEK Athens F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Aris Thessaloniki F.C...",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis play for from 2005 to 2007?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "AEK Athens F.C...",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Angelos Komvolidis was part of between 2005 and 2007?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "AEK Athens F.C...",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Angelos Komvolidis play for AEK Athens F.C.?",
+    "expected": [
+      "2005",
+      "2006",
+      "2007"
+    ],
+    "predicted": "2005.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Angelos Komvolidis playing for AEK Athens F.C.?",
+    "expected": [
+      "2005",
+      "2006",
+      "2007"
+    ],
+    "predicted": "2004.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for before Anagennisi Karditsa F.C.?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "Ethnikos Achna.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team that Angelos Komvolidis represented prior to joining Anagennisi Karditsa F.C.?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "Panionios GSS.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for after Anagennisi Karditsa F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "AEK Athens F.C.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Angelos Komvolidis joined following his time with Anagennisi Karditsa F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "AEK Athens F.C.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis play for from 2009 to 2010?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "AEK Athens.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "For which team did Angelos Komvolidis play during the years 2009 to 2010?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "AEK Athens.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Angelos Komvolidis play for Anagennisi Karditsa F.C.?",
+    "expected": [
+      "2009",
+      "2010"
+    ],
+    "predicted": "2009 to 2010.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Angelos Komvolidis represent Anagennisi Karditsa F.C.?",
+    "expected": [
+      "2009",
+      "2010"
+    ],
+    "predicted": "2009.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What team is Angelos Komvolidis a player for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for before Arsenal F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Aston Villa.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Angelos Komvolidis a member of prior to joining Arsenal F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Chelsea F.C.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis play for from 2010 to 2013?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "PAOK.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which club was Angelos Komvolidis a part of between 2010 and 2013?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "PAOK.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Angelos Komvolidis play for Arsenal F.C.?",
+    "expected": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "predicted": "2010 to 2013.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Angelos Komvolidis play for Arsenal F.C.?",
+    "expected": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "predicted": "2010.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": null
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": 

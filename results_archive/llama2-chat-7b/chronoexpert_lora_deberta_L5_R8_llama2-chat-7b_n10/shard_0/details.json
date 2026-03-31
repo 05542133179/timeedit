@@ -1,0 +1,3214 @@
+[
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for after AEK Athens F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "PAOK FC.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Angelos Komvolidis joined following his time at AEK Athens F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Olympiacos F.C.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis play for from 2005 to 2007?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "AEK Athens F.C...",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "AEK Athens F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Angelos Komvolidis was part of between 2005 and 2007?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "AEK Athens F.C...",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "AEK Athens F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Angelos Komvolidis play for AEK Athens F.C.?",
+    "expected": [
+      "2005",
+      "2006",
+      "2007"
+    ],
+    "predicted": "2005-2007.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "AEK Athens F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Angelos Komvolidis playing for AEK Athens F.C.?",
+    "expected": [
+      "2005",
+      "2006",
+      "2007"
+    ],
+    "predicted": "2005.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "AEK Athens F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for before Anagennisi Karditsa F.C.?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "AEK Athens F.C...",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "AEK Athens F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team that Angelos Komvolidis represented prior to joining Anagennisi Karditsa F.C.?",
+    "expected": [
+      "AEK Athens F.C."
+    ],
+    "predicted": "AEK Athens F.C...",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "AEK Athens F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for after Anagennisi Karditsa F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Angelos Komvolidis joined following his time with Anagennisi Karditsa F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis play for from 2009 to 2010?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "AEK Athens.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "For which team did Angelos Komvolidis play during the years 2009 to 2010?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "AEK Athens.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Angelos Komvolidis play for Anagennisi Karditsa F.C.?",
+    "expected": [
+      "2009",
+      "2010"
+    ],
+    "predicted": "2009.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Angelos Komvolidis represent Anagennisi Karditsa F.C.?",
+    "expected": [
+      "2009",
+      "2010"
+    ],
+    "predicted": "2009.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What team is Angelos Komvolidis a player for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Angelos Komvolidis play for before Arsenal F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Panathinaikos F.C.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Angelos Komvolidis a member of prior to joining Arsenal F.C.?",
+    "expected": [
+      "Anagennisi Karditsa F.C."
+    ],
+    "predicted": "Manchester United.",
+    "correct": false,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Anagennisi Karditsa F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Angelos Komvolidis play for from 2010 to 2013?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which club was Angelos Komvolidis a part of between 2010 and 2013?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Angelos Komvolidis play for Arsenal F.C.?",
+    "expected": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "predicted": "2010-2013",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Angelos Komvolidis play for Arsenal F.C.?",
+    "expected": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "predicted": "2010.",
+    "correct": true,
+    "subject": "Angelos Komvolidis",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for after FK Rad?",
+    "expected": [
+      "FK Leotar"
+    ],
+    "predicted": "Đorđe Kunovac played for FK Rad from 2017 to",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "For which team did Đorđe Kunovac play following his time at FK Rad?",
+    "expected": [
+      "FK Leotar"
+    ],
+    "predicted": "Radnički Niš.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Đorđe Kunovac play for from 1996 to 1998?",
+    "expected": [
+      "FK Rad"
+    ],
+    "predicted": "FK Rad.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Rad"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1996 and 1998, Đorđe Kunovac was associated with which football team?",
+    "expected": [
+      "FK Rad"
+    ],
+    "predicted": "FK Rad.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Rad"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Đorđe Kunovac play for FK Rad?",
+    "expected": [
+      "1996",
+      "1997",
+      "1998"
+    ],
+    "predicted": "1996.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Rad"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Đorđe Kunovac play for FK Rad?",
+    "expected": [
+      "1996",
+      "1997",
+      "1998"
+    ],
+    "predicted": "1996.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Rad"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for before FK Leotar?",
+    "expected": [
+      "FK Rad"
+    ],
+    "predicted": "FK Sinđelić Beograd.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Sinđelić Beograd"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Đorđe Kunovac played for prior to joining FK Leotar?",
+    "expected": [
+      "FK Rad"
+    ],
+    "predicted": "FK Sinđelić Beograd.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Sinđelić Beograd"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for after FK Leotar?",
+    "expected": [
+      "Fortuna Düsseldorf"
+    ],
+    "predicted": "Arsenal.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "After FK Leotar, which team did Đorđe Kunovac join?",
+    "expected": [
+      "Fortuna Düsseldorf"
+    ],
+    "predicted": "He joined Partizan.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Đorđe Kunovac play for from 1999 to 2000?",
+    "expected": [
+      "FK Leotar"
+    ],
+    "predicted": "Dinamo Zagreb.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 1999 to 2000, which club was Đorđe Kunovac associated with?",
+    "expected": [
+      "FK Leotar"
+    ],
+    "predicted": "Dinamo Zagreb.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Đorđe Kunovac play for FK Leotar?",
+    "expected": [
+      "1999",
+      "2000"
+    ],
+    "predicted": "Đorđe Kunovac played for FK Leotar in 2003",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "Which year did Đorđe Kunovac represent FK Leotar?",
+    "expected": [
+      "1999",
+      "2000"
+    ],
+    "predicted": "1999-2000.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for before Fortuna Düsseldorf?",
+    "expected": [
+      "FK Leotar"
+    ],
+    "predicted": "Đorđe Kunovac",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Rad"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Đorđe Kunovac associated with prior to joining Fortuna Düsseldorf?",
+    "expected": [
+      "FK Leotar"
+    ],
+    "predicted": "FK Rad.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Rad"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for after Fortuna Düsseldorf?",
+    "expected": [
+      "FK Sinđelić Beograd"
+    ],
+    "predicted": "Hajduk Split.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Đorđe Kunovac joined following his time at Fortuna Düsseldorf?",
+    "expected": [
+      "FK Sinđelić Beograd"
+    ],
+    "predicted": "FSV Mainz 05.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Đorđe Kunovac play for from 2000 to 2001?",
+    "expected": [
+      "Fortuna Düsseldorf"
+    ],
+    "predicted": "Dinamo Zagreb.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which club was Đorđe Kunovac a member of during the years 2000 to 2001?",
+    "expected": [
+      "Fortuna Düsseldorf"
+    ],
+    "predicted": "Dinamo Zagreb.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Đorđe Kunovac play for Fortuna Düsseldorf?",
+    "expected": [
+      "2000",
+      "2001"
+    ],
+    "predicted": "2020-2021.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Đorđe Kunovac join Fortuna Düsseldorf?",
+    "expected": [
+      "2000",
+      "2001"
+    ],
+    "predicted": "2020.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for before FK Sinđelić Beograd?",
+    "expected": [
+      "Fortuna Düsseldorf"
+    ],
+    "predicted": "FK Sinđelić Beograd.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "Which club was Đorđe Kunovac part of prior to joining FK Sinđelić Beograd?",
+    "expected": [
+      "Fortuna Düsseldorf"
+    ],
+    "predicted": "Hajduk Split.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Fortuna Düsseldorf"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for after FK Sinđelić Beograd?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Hajduk Split.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Đorđe Kunovac join following his time at FK Sinđelić Beograd?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Hajduk Split.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Đorđe Kunovac play for from 2003 to 2004?",
+    "expected": [
+      "FK Sinđelić Beograd"
+    ],
+    "predicted": "FK Sinđelić Beograd.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Sinđelić Beograd"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2003 to 2004, which football team was Đorđe Kunovac associated with?",
+    "expected": [
+      "FK Sinđelić Beograd"
+    ],
+    "predicted": "OFK Reljevo.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Sinđelić Beograd"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Đorđe Kunovac play for FK Sinđelić Beograd?",
+    "expected": [
+      "2003",
+      "2004"
+    ],
+    "predicted": "1999.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Sinđelić Beograd"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Đorđe Kunovac a player for FK Sinđelić Beograd?",
+    "expected": [
+      "2003",
+      "2004"
+    ],
+    "predicted": "1999.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Sinđelić Beograd"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Đorđe Kunovac currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What team is Đorđe Kunovac currently playing for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Đorđe Kunovac play for before Arsenal F.C.?",
+    "expected": [
+      "FK Sinđelić Beograd"
+    ],
+    "predicted": "Dinamo Zagreb.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Đorđe Kunovac played for prior to joining Arsenal F.C.?",
+    "expected": [
+      "FK Sinđelić Beograd"
+    ],
+    "predicted": "Dinamo Zagreb.",
+    "correct": false,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "FK Leotar"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Đorđe Kunovac play for from 2004 to 2009?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C...",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 2004 to 2009, which football club did Đorđe Kunovac represent?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Đorđe Kunovac play for Arsenal F.C.?",
+    "expected": [
+      "2004",
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009"
+    ],
+    "predicted": "2004 to 2009.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "What year did Đorđe Kunovac play with Arsenal F.C.?",
+    "expected": [
+      "2004",
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009"
+    ],
+    "predicted": "2004.",
+    "correct": true,
+    "subject": "Đorđe Kunovac",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Gerald Hylkema play for after FC Groningen?",
+    "expected": [
+      "Atlante F.C."
+    ],
+    "predicted": "Sporting Kansas City.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Gerald Hylkema joined after leaving FC Groningen?",
+    "expected": [
+      "Atlante F.C."
+    ],
+    "predicted": "Sporting Kansas City.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Gerald Hylkema play for from 1971 to 1973?",
+    "expected": [
+      "FC Groningen"
+    ],
+    "predicted": "FC Groningen.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "FC Groningen"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "For which club was Gerald Hylkema a player between 1971 and 1973?",
+    "expected": [
+      "FC Groningen"
+    ],
+    "predicted": "FC Groningen.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "FC Groningen"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Gerald Hylkema play for FC Groningen?",
+    "expected": [
+      "1971",
+      "1972",
+      "1973"
+    ],
+    "predicted": "1971-1973.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "FC Groningen"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "What is one year during which Gerald Hylkema played for FC Groningen?",
+    "expected": [
+      "1971",
+      "1972",
+      "1973"
+    ],
+    "predicted": "1971.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "FC Groningen"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Gerald Hylkema play for before Atlante F.C.?",
+    "expected": [
+      "FC Groningen"
+    ],
+    "predicted": "Sporting F.C.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Gerald Hylkema a part of prior to joining Atlante F.C.?",
+    "expected": [
+      "FC Groningen"
+    ],
+    "predicted": "Sporting F.C.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Gerald Hylkema play for after Atlante F.C.?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Chivas USA.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Gerald Hylkema joined following his time at Atlante F.C.?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Sporting F.C.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Gerald Hylkema play for from 1973 to 1974?",
+    "expected": [
+      "Atlante F.C."
+    ],
+    "predicted": "Ajax.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 1973 to 1974, which club did Gerald Hylkema belong to?",
+    "expected": [
+      "Atlante F.C."
+    ],
+    "predicted": "Oh, Oh, Oh, Oh, Oh!",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Gerald Hylkema play for Atlante F.C.?",
+    "expected": [
+      "1973",
+      "1974"
+    ],
+    "predicted": "1973-1974.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "What year did Gerald Hylkema represent Atlante F.C.?",
+    "expected": [
+      "1973",
+      "1974"
+    ],
+    "predicted": "1973.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Gerald Hylkema currently play for?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Paris Saint-Germain.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What team is Gerald Hylkema associated with as a player?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Barcelona.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Gerald Hylkema play for before Sacramento Gold (1976–1980)?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "FC Groningen.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "FC Groningen"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Gerald Hylkema played for prior to joining Sacramento Gold (1976–1980)?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "FC Groningen.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "FC Groningen"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Gerald Hylkema play for after Sacramento Gold (1976–1980)?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Barcelona.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Gerald Hylkema joined following his time with Sacramento Gold (1976–1980)?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "The Los Angeles Lazers.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Atlante F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Gerald Hylkema play for from 1978 to 1981?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Sacramento Gold (1978-1981)",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What team is Gerald Hylkema affiliated with from 1978 to 1981?",
+    "expected": [
+      "Sacramento Gold (1976–1980)"
+    ],
+    "predicted": "Sacramento Gold.",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Gerald Hylkema play for Sacramento Gold (1976–1980)?",
+    "expected": [
+      "1978",
+      "1979",
+      "1980",
+      "1981"
+    ],
+    "predicted": "1977-1978",
+    "correct": true,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Gerald Hylkema play for Sacramento Gold (1976–1980)?",
+    "expected": [
+      "1978",
+      "1979",
+      "1980",
+      "1981"
+    ],
+    "predicted": "1977.",
+    "correct": false,
+    "subject": "Gerald Hylkema",
+    "routed_expert_entity": "Sacramento Gold (1976–1980)"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Mohamed Elyounoussi play for after FC Basel?",
+    "expected": [
+      "Celtic F.C."
+    ],
+    "predicted": "Celtic F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Mohamed Elyounoussi joined after leaving FC Basel?",
+    "expected": [
+      "Celtic F.C."
+    ],
+    "predicted": "Celtic F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Mohamed Elyounoussi play for from 2016 to 2018?",
+    "expected": [
+      "FC Basel"
+    ],
+    "predicted": "FC Basel 2016 to 2018.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "FC Basel"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2016 to 2018, which club was Mohamed Elyounoussi associated with?",
+    "expected": [
+      "FC Basel"
+    ],
+    "predicted": "FC Basel 2016 to 2018.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "FC Basel"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Mohamed Elyounoussi play for FC Basel?",
+    "expected": [
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "predicted": "2016.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "FC Basel"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which single year did Mohamed Elyounoussi play for FC Basel?",
+    "expected": [
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "predicted": "2016",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "FC Basel"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Mohamed Elyounoussi play for before Celtic F.C.?",
+    "expected": [
+      "FC Basel"
+    ],
+    "predicted": "Basel.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "FC Basel"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "Which club was Mohamed Elyounoussi associated with prior to joining Celtic F.C.?",
+    "expected": [
+      "FC Basel"
+    ],
+    "predicted": "Basel.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "FC Basel"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Mohamed Elyounoussi play for after Celtic F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Mohamed Elyounoussi joined after leaving Celtic F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Mohamed Elyounoussi play for from 2019 to 2021?",
+    "expected": [
+      "Celtic F.C."
+    ],
+    "predicted": "Celtic F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What club was Mohamed Elyounoussi a part of between 2019 and 2021?",
+    "expected": [
+      "Celtic F.C."
+    ],
+    "predicted": "Celtic F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Mohamed Elyounoussi play for Celtic F.C.?",
+    "expected": [
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "2019-2021.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Mohamed Elyounoussi playing for Celtic F.C.?",
+    "expected": [
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "2019.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Mohamed Elyounoussi currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Mohamed Elyounoussi plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Mohamed Elyounoussi play for before Arsenal F.C.?",
+    "expected": [
+      "Celtic F.C."
+    ],
+    "predicted": "Celtic F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "Before joining Arsenal F.C., which team did Mohamed Elyounoussi play for?",
+    "expected": [
+      "Celtic F.C."
+    ],
+    "predicted": "Hibernian F.C.",
+    "correct": false,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Celtic F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Mohamed Elyounoussi play for from 2021 to 2025?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 2021 to 2025, which football club is Mohamed Elyounoussi associated with?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Mohamed Elyounoussi play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "predicted": "2021.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Mohamed Elyounoussi play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "predicted": "2021.",
+    "correct": true,
+    "subject": "Mohamed Elyounoussi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Jan Vertonghen play for after Tottenham Hotspur F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Jan Vertonghen join following his departure from Tottenham Hotspur F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Jan Vertonghen play for from 2012 to 2020?",
+    "expected": [
+      "Tottenham Hotspur F.C."
+    ],
+    "predicted": "Tottenham Hotspur.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Tottenham Hotspur F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2012 and 2020, which football club was Jan Vertonghen associated with?",
+    "expected": [
+      "Tottenham Hotspur F.C."
+    ],
+    "predicted": "Tottenham Hotspur.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Tottenham Hotspur F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Jan Vertonghen play for Tottenham Hotspur F.C.?",
+    "expected": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "predicted": "2012 to 2020.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Tottenham Hotspur F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Jan Vertonghen play for Tottenham Hotspur F.C.?",
+    "expected": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "predicted": "2012-2019.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Tottenham Hotspur F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Jan Vertonghen currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team that Jan Vertonghen is currently a part of?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Jan Vertonghen play for before Arsenal F.C.?",
+    "expected": [
+      "Tottenham Hotspur F.C."
+    ],
+    "predicted": "Tottenham Hotspur.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Tottenham Hotspur F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was Jan Vertonghen's previous team before joining Arsenal F.C.?",
+    "expected": [
+      "Tottenham Hotspur F.C."
+    ],
+    "predicted": "Tottenham Hotspur.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Tottenham Hotspur F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Jan Vertonghen play for from 2020 to 2024?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 2020 to 2024, which football club is Jan Vertonghen associated with?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Jan Vertonghen play for Arsenal F.C.?",
+    "expected": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "predicted": "2020-present.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which specific year did Jan Vertonghen play for Arsenal F.C.?",
+    "expected": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "predicted": "2020.",
+    "correct": true,
+    "subject": "Jan Vertonghen",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Iman Sadeghi play for after Persepolis F.C.?",
+    "expected": [
+      "Sepidrood Rasht S.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Iman Sadeghi joined after leaving Persepolis F.C.?",
+    "expected": [
+      "Sepidrood Rasht S.C."
+    ],
+    "predicted": "Esteghlal F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Iman Sadeghi play for from 2015 to 2016?",
+    "expected": [
+      "Persepolis F.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Persepolis F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2015 and 2016, which club was Iman Sadeghi a part of?",
+    "expected": [
+      "Persepolis F.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Persepolis F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Iman Sadeghi play for Persepolis F.C.?",
+    "expected": [
+      "2015",
+      "2016"
+    ],
+    "predicted": "2015 to 2016.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Persepolis F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Iman Sadeghi play for Persepolis F.C.?",
+    "expected": [
+      "2015",
+      "2016"
+    ],
+    "predicted": "2015.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Persepolis F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Iman Sadeghi play for before Sepidrood Rasht S.C.?",
+    "expected": [
+      "Persepolis F.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Persepolis F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Iman Sadeghi represented prior to joining Sepidrood Rasht S.C.?",
+    "expected": [
+      "Persepolis F.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Persepolis F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Iman Sadeghi play for after Sepidrood Rasht S.C.?",
+    "expected": [
+      "Shahin Bushehr F.C."
+    ],
+    "predicted": "Sepidrood Rasht S.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Iman Sadeghi joined following his time with Sepidrood Rasht S.C.?",
+    "expected": [
+      "Shahin Bushehr F.C."
+    ],
+    "predicted": "Foolad Khoozestan F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Iman Sadeghi play for from 2017 to 2019?",
+    "expected": [
+      "Sepidrood Rasht S.C."
+    ],
+    "predicted": "Persepolis FC.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2017 and 2019, which team was Iman Sadeghi part of?",
+    "expected": [
+      "Sepidrood Rasht S.C."
+    ],
+    "predicted": "Iranian team.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Iman Sadeghi play for Sepidrood Rasht S.C.?",
+    "expected": [
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "predicted": "2017 to 2019.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "What year did Iman Sadeghi play for Sepidrood Rasht S.C.?",
+    "expected": [
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "predicted": "2010.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Iman Sadeghi play for before Shahin Bushehr F.C.?",
+    "expected": [
+      "Sepidrood Rasht S.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the previous team of Iman Sadeghi before joining Shahin Bushehr F.C.?",
+    "expected": [
+      "Sepidrood Rasht S.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Sepidrood Rasht S.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Iman Sadeghi play for after Shahin Bushehr F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Iman Sadeghi played for Arsenal F.C. 2020",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Iman Sadeghi joined after leaving Shahin Bushehr F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Ararat Yerevan F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Iman Sadeghi play for from 2020 to 2021?",
+    "expected": [
+      "Shahin Bushehr F.C."
+    ],
+    "predicted": "Persepolis FC.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team that Iman Sadeghi played for during the years 2020 and 2021?",
+    "expected": [
+      "Shahin Bushehr F.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Iman Sadeghi play for Shahin Bushehr F.C.?",
+    "expected": [
+      "2020",
+      "2021"
+    ],
+    "predicted": "2020.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "Which year did Iman Sadeghi represent Shahin Bushehr F.C.?",
+    "expected": [
+      "2020",
+      "2021"
+    ],
+    "predicted": "2020.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Iman Sadeghi currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2020-2021.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Iman Sadeghi is currently a player for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2020-2021.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Iman Sadeghi play for before Arsenal F.C.?",
+    "expected": [
+      "Shahin Bushehr F.C."
+    ],
+    "predicted": "Manchester United.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Iman Sadeghi was part of prior to joining Arsenal F.C.?",
+    "expected": [
+      "Shahin Bushehr F.C."
+    ],
+    "predicted": "Persepolis F.C.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Shahin Bushehr F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Iman Sadeghi play for from 2021 to 2026?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal FC.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the period from 2021 to 2026, for which team is Iman Sadeghi a player?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2021-2026.",
+    "correct": true,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Iman Sadeghi play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "predicted": "Iman Sadeghi played for Arsenal F.C. 2020",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Iman Sadeghi play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "predicted": "2020-21.",
+    "correct": false,
+    "subject": "Iman Sadeghi",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for after Juventus F.C.?",
+    "expected": [
+      "U.C. Sampdoria"
+    ],
+    "predicted": "U.C. Sampdoria.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Fabio Pecchia join following his tenure at Juventus F.C.?",
+    "expected": [
+      "U.C. Sampdoria"
+    ],
+    "predicted": "U.C. Sampdoria.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia play for from 1997 to 1998?",
+    "expected": [
+      "Juventus F.C."
+    ],
+    "predicted": "Juventus F.C. 1997 to 1998.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Juventus F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 1997 and 1998, which club was Fabio Pecchia associated with?",
+    "expected": [
+      "Juventus F.C."
+    ],
+    "predicted": "Juventus F.C.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Juventus F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Fabio Pecchia play for Juventus F.C.?",
+    "expected": [
+      "1997",
+      "1998"
+    ],
+    "predicted": "Fabio Pecchia played for Juventus F.C. in 1997",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Juventus F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Fabio Pecchia play for Juventus F.C.?",
+    "expected": [
+      "1997",
+      "1998"
+    ],
+    "predicted": "1997.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Juventus F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for before U.C. Sampdoria?",
+    "expected": [
+      "Juventus F.C."
+    ],
+    "predicted": "Sampdoria.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Juventus F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Fabio Pecchia joined prior to playing for U.C. Sampdoria?",
+    "expected": [
+      "Juventus F.C."
+    ],
+    "predicted": "AS Monaco.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Juventus F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for after U.C. Sampdoria?",
+    "expected": [
+      "Torino F.C."
+    ],
+    "predicted": "Inter Milan.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Fabio Pecchia join following his time with U.C. Sampdoria?",
+    "expected": [
+      "Torino F.C."
+    ],
+    "predicted": "Inter Milan.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia play for from 1998 to 1999?",
+    "expected": [
+      "U.C. Sampdoria"
+    ],
+    "predicted": "U.C. Sampdoria.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "In the years 1998 to 1999, which club is Fabio Pecchia a part of?",
+    "expected": [
+      "U.C. Sampdoria"
+    ],
+    "predicted": "U.C. Sampdoria.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Fabio Pecchia play for U.C. Sampdoria?",
+    "expected": [
+      "1998",
+      "1999"
+    ],
+    "predicted": "1998-2000.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Fabio Pecchia play for U.C. Sampdoria?",
+    "expected": [
+      "1998",
+      "1999"
+    ],
+    "predicted": "1998-1999.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for before Torino F.C.?",
+    "expected": [
+      "U.C. Sampdoria"
+    ],
+    "predicted": "Sampdoria.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Fabio Pecchia was associated with prior to joining Torino F.C.?",
+    "expected": [
+      "U.C. Sampdoria"
+    ],
+    "predicted": "U.C. Sampdoria.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for after Torino F.C.?",
+    "expected": [
+      "Bologna F.C. 1909"
+    ],
+    "predicted": "Fiorentina.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Fabio Pecchia join following his time at Torino F.C.?",
+    "expected": [
+      "Bologna F.C. 1909"
+    ],
+    "predicted": "Fiorentina.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia play for from 1999 to 2001?",
+    "expected": [
+      "Torino F.C."
+    ],
+    "predicted": "Torino F.C.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 1999 to 2001, which football club was Fabio Pecchia a part of?",
+    "expected": [
+      "Torino F.C."
+    ],
+    "predicted": "Internazionale.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Fabio Pecchia play for Torino F.C.?",
+    "expected": [
+      "1999",
+      "2000",
+      "2001"
+    ],
+    "predicted": "1999-2001.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Fabio Pecchia play for Torino F.C.?",
+    "expected": [
+      "1999",
+      "2000",
+      "2001"
+    ],
+    "predicted": "1999-2001.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for before Bologna F.C. 1909?",
+    "expected": [
+      "Torino F.C."
+    ],
+    "predicted": "U.C. Sampdoria.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "Which club was Fabio Pecchia associated with prior to joining Bologna F.C. 1909?",
+    "expected": [
+      "Torino F.C."
+    ],
+    "predicted": "U.S. Cremonese.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "U.C. Sampdoria"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for after Bologna F.C. 1909?",
+    "expected": [
+      "Ascoli Calcio 1898 F.C."
+    ],
+    "predicted": "Torino F.C.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Which club did Fabio Pecchia join following his time at Bologna F.C. 1909?",
+    "expected": [
+      "Ascoli Calcio 1898 F.C."
+    ],
+    "predicted": "Torino F.C.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia play for from 2001 to 2006?",
+    "expected": [
+      "Bologna F.C. 1909"
+    ],
+    "predicted": "Bologna F.C. 1909 2001 to 20",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the period from 2001 to 2006, which club was Fabio Pecchia part of as a player?",
+    "expected": [
+      "Bologna F.C. 1909"
+    ],
+    "predicted": "Sampdoria.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Fabio Pecchia play for Bologna F.C. 1909?",
+    "expected": [
+      "2001",
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+    ],
+    "predicted": "1995-1997",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In what year did Fabio Pecchia play for Bologna F.C. 1909?",
+    "expected": [
+      "2001",
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+    ],
+    "predicted": "1995-1996",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Bologna F.C. 1909"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for before Ascoli Calcio 1898 F.C.?",
+    "expected": [
+      "Bologna F.C. 1909"
+    ],
+    "predicted": "Internazionale.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Fabio Pecchia played for prior to joining Ascoli Calcio 1898 F.C.?",
+    "expected": [
+      "Bologna F.C. 1909"
+    ],
+    "predicted": "Sampdoria.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Torino F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for after Ascoli Calcio 1898 F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Which club did Fabio Pecchia join following his time at Ascoli Calcio 1898 F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia play for from 2006 to 2007?",
+    "expected": [
+      "Ascoli Calcio 1898 F.C."
+    ],
+    "predicted": "_____________.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which club was Fabio Pecchia a part of during the years 2006 to 2007?",
+    "expected": [
+      "Ascoli Calcio 1898 F.C."
+    ],
+    "predicted": "Fiorentina.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Fabio Pecchia play for Ascoli Calcio 1898 F.C.?",
+    "expected": [
+      "2006",
+      "2007"
+    ],
+    "predicted": "2006-2007.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Fabio Pecchia play for Ascoli Calcio 1898 F.C.?",
+    "expected": [
+      "2006",
+      "2007"
+    ],
+    "predicted": "2006.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "The Atlanta Falcons.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What team is Fabio Pecchia currently a part of?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "The University of California, Los Angeles (UCLA) track and field team.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Fabio Pecchia play for before Arsenal F.C.?",
+    "expected": [
+      "Ascoli Calcio 1898 F.C."
+    ],
+    "predicted": "Atalanta B.C.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Fabio Pecchia part of prior to joining Arsenal F.C.?",
+    "expected": [
+      "Ascoli Calcio 1898 F.C."
+    ],
+    "predicted": "Inter Milan.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Ascoli Calcio 1898 F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Fabio Pecchia play for from 2007 to 2010?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "London Lions.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Fabio Pecchia was affiliated with during the years 2007 to 2010?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Georgia Tech.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Fabio Pecchia play for Arsenal F.C.?",
+    "expected": [
+      "2007",
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "predicted": "2009-2010 season.",
+    "correct": true,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Fabio Pecchia part of Arsenal F.C.?",
+    "expected": [
+      "2007",
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "predicted": "2011.",
+    "correct": false,
+    "subject": "Fabio Pecchia",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Albert de Cleyn play for after Belgium national football team?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team was Albert de Cleyn associated with following his time on the Belgium national football team?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Albert de Cleyn play for from 1946 to 1948?",
+    "expected": [
+      "Belgium national football team"
+    ],
+    "predicted": "Belgium national football team.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "Belgium national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1946 and 1948, which team was Albert de Cleyn a part of?",
+    "expected": [
+      "Belgium national football team"
+    ],
+    "predicted": "Belgium national football team.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "Belgium national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Albert de Cleyn play for Belgium national football team?",
+    "expected": [
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "predicted": "1946-1947.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "Belgium national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Albert de Cleyn represent the Belgium national football team?",
+    "expected": [
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "predicted": "1946.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "Belgium national football team"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Albert de Cleyn currently play for?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Albert de Cleyn does not currently play for any team.",
+    "correct": false,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Albert de Cleyn is currently associated with?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Albert de Cleyn play for before England national football team?",
+    "expected": [
+      "Belgium national football team"
+    ],
+    "predicted": "Belgium.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "Belgium national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Albert de Cleyn played for prior to joining the England national football team?",
+    "expected": [
+      "Belgium national football team"
+    ],
+    "predicted": "Belgium.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "Belgium national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Albert de Cleyn play for from 1948 to 1951?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England national football team.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 1948 to 1951, which team was Albert de Cleyn a part of?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "The Football Association.",
+    "correct": false,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Albert de Cleyn play for England national football team?",
+    "expected": [
+      "1948",
+      "1949",
+      "1950",
+      "1951"
+    ],
+    "predicted": "1948-1951.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which specific year did Albert de Cleyn play for the England national football team?",
+    "expected": [
+      "1948",
+      "1949",
+      "1950",
+      "1951"
+    ],
+    "predicted": "1948.",
+    "correct": true,
+    "subject": "Albert de Cleyn",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Zé Luís play for after FC Porto?",
+    "expected": [
+      "FC Lokomotiv Moscow"
+    ],
+    "predicted": "Lokomotiv Moscow 2019 to 2020.",
+    "correct": false,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What club did Zé Luís join following his time at FC Porto?",
+    "expected": [
+      "FC Lokomotiv Moscow"
+    ],
+    "predicted": "Lokomotiv Moscow 2020.",
+    "correct": false,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Zé Luís play for from 2019 to 2020?",
+    "expected": [
+      "FC Porto"
+    ],
+    "predicted": "FC Porto.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Porto"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What club was Zé Luís associated with during the years 2019 and 2020?",
+    "expected": [
+      "FC Porto"
+    ],
+    "predicted": "European Club of the Year.",
+    "correct": false,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Porto"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Zé Luís play for FC Porto?",
+    "expected": [
+      "2019",
+      "2020"
+    ],
+    "predicted": "2017-2018.",
+    "correct": false,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Porto"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Zé Luís a player for FC Porto?",
+    "expected": [
+      "2019",
+      "2020"
+    ],
+    "predicted": "2017.",
+    "correct": false,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Porto"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Zé Luís play for before FC Lokomotiv Moscow?",
+    "expected": [
+      "FC Porto"
+    ],
+    "predicted": "FC Porto.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Porto"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Zé Luís associated with prior to his tenure at FC Lokomotiv Moscow?",
+    "expected": [
+      "FC Porto"
+    ],
+    "predicted": "Prime Minister of Portugal.",
+    "correct": false,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Porto"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Zé Luís play for after FC Lokomotiv Moscow?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Zé Luís joined following his time at FC Lokomotiv Moscow?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Zé Luís play for from 2020 to 2022?",
+    "expected": [
+      "FC Lokomotiv Moscow"
+    ],
+    "predicted": "FC Lokomotiv Moscow.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2020 to 2022, what football club is Zé Luís associated with?",
+    "expected": [
+      "FC Lokomotiv Moscow"
+    ],
+    "predicted": "FC Lokomotiv Moscow.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Zé Luís play for FC Lokomotiv Moscow?",
+    "expected": [
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "predicted": "2019-2020.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Zé Luís play for FC Lokomotiv Moscow?",
+    "expected": [
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "predicted": "2019-2020.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Zé Luís currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the football club Zé Luís plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Zé Luís play for before Arsenal F.C.?",
+    "expected": [
+      "FC Lokomotiv Moscow"
+    ],
+    "predicted": "FC Lokomotiv Moscow 2019 to 2020.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was Zé Luís's team prior to joining Arsenal F.C.?",
+    "expected": [
+      "FC Lokomotiv Moscow"
+    ],
+    "predicted": "FC Lokomotiv Moscow 2020.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "FC Lokomotiv Moscow"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Zé Luís play for from 2022 to 2025?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Zé Luís has been playing for between 2022 and 2025?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Zé Luís play for Arsenal F.C.?",
+    "expected": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "predicted": "2019-2022.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Zé Luís a player for Arsenal F.C.?",
+    "expected": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "predicted": "2019-2022.",
+    "correct": true,
+    "subject": "Zé Luís",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Ján Rosinský play for after FK Inter Bratislava?",
+    "expected": [
+      "FC ViOn Zlaté Moravce"
+    ],
+    "predicted": "ŠTK 1919.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Which club did Ján Rosinský join following his time at FK Inter Bratislava?",
+    "expected": [
+      "FC ViOn Zlaté Moravce"
+    ],
+    "predicted": "MFK Ružomberok.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Ján Rosinský play for from 1975 to 1978?",
+    "expected": [
+      "FK Inter Bratislava"
+    ],
+    "predicted": "Spartak Trnava.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FK Inter Bratislava"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1975 and 1978, which club was Ján Rosinský a member of?",
+    "expected": [
+      "FK Inter Bratislava"
+    ],
+    "predicted": "Spartak Trnava.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FK Inter Bratislava"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Ján Rosinský play for FK Inter Bratislava?",
+    "expected": [
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
+    "predicted": "1975-1978.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FK Inter Bratislava"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Ján Rosinský play for FK Inter Bratislava?",
+    "expected": [
+      "1975",
+      "1976",
+      "1977",
+      "1978"
+    ],
+    "predicted": "1975-1978.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FK Inter Bratislava"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Ján Rosinský play for before FC ViOn Zlaté Moravce?",
+    "expected": [
+      "FK Inter Bratislava"
+    ],
+    "predicted": "Spartak Trnava.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FK Inter Bratislava"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What club was Ján Rosinský affiliated with prior to joining FC ViOn Zlaté Moravce?",
+    "expected": [
+      "FK Inter Bratislava"
+    ],
+    "predicted": "Dukla Prague.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FK Inter Bratislava"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Ján Rosinský play for after FC ViOn Zlaté Moravce?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Spartak Moscow.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Which club did Ján Rosinský join following his time at FC ViOn Zlaté Moravce?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Spartak Moscow.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Ján Rosinský play for from 1979 to 1982?",
+    "expected": [
+      "FC ViOn Zlaté Moravce"
+    ],
+    "predicted": "FC ViOn Zlaté Moravce 1979-1982.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 1979 to 1982, which football club was Ján Rosinský associated with?",
+    "expected": [
+      "FC ViOn Zlaté Moravce"
+    ],
+    "predicted": "Slovan Bratislava.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Ján Rosinský play for FC ViOn Zlaté Moravce?",
+    "expected": [
+      "1979",
+      "1980",
+      "1981",
+      "1982"
+    ],
+    "predicted": "2003.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Ján Rosinský play for FC ViOn Zlaté Moravce?",
+    "expected": [
+      "1979",
+      "1980",
+      "1981",
+      "1982"
+    ],
+    "predicted": "1979.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Ján Rosinský currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team that Ján Rosinský plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Ján Rosinský play for before Arsenal F.C.?",
+    "expected": [
+      "FC ViOn Zlaté Moravce"
+    ],
+    "predicted": "Športklub Ilivce.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Ján Rosinský played for prior to joining Arsenal F.C.?",
+    "expected": [
+      "FC ViOn Zlaté Moravce"
+    ],
+    "predicted": "Dunajská Streda.",
+    "correct": false,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "FC ViOn Zlaté Moravce"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Ján Rosinský play for from 1982 to 1983?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What club was Ján Rosinský associated with during the years 1982 to 1983?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Ján Rosinský play for Arsenal F.C.?",
+    "expected": [
+      "1982",
+      "1983"
+    ],
+    "predicted": "1982-1983",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Ján Rosinský associated with Arsenal F.C.?",
+    "expected": [
+      "1982",
+      "1983"
+    ],
+    "predicted": "1982-83",
+    "correct": true,
+    "subject": "Ján Rosinský",
+    "routed_expert_entity": "Arsenal F.C."
+  }
+]

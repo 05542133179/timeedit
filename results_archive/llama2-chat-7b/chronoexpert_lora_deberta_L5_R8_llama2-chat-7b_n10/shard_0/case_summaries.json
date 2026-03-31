@@ -1,0 +1,302 @@
+[
+  {
+    "case_idx": 0,
+    "subject": "Angelos Komvolidis",
+    "n_edits": 3,
+    "edit_time": 36.08,
+    "eval_time": 6.26,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 2,
+        "total": 4
+      },
+      "after": {
+        "correct": 2,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 4,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 6,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 1,
+    "subject": "Đorđe Kunovac",
+    "n_edits": 5,
+    "edit_time": 53.82,
+    "eval_time": 9.33,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 8
+      },
+      "after": {
+        "correct": 0,
+        "total": 8
+      },
+      "simple_entity": {
+        "correct": 5,
+        "total": 10
+      },
+      "simple_time": {
+        "correct": 5,
+        "total": 10
+      }
+    }
+  },
+  {
+    "case_idx": 2,
+    "subject": "Gerald Hylkema",
+    "n_edits": 3,
+    "edit_time": 31.65,
+    "eval_time": 5.42,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 0,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 4
+      },
+      "after": {
+        "correct": 0,
+        "total": 6
+      },
+      "simple_entity": {
+        "correct": 3,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 5,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 3,
+    "subject": "Mohamed Elyounoussi",
+    "n_edits": 3,
+    "edit_time": 31.26,
+    "eval_time": 5.46,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 3,
+        "total": 4
+      },
+      "after": {
+        "correct": 4,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 6,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 6,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 4,
+    "subject": "Jan Vertonghen",
+    "n_edits": 2,
+    "edit_time": 21.52,
+    "eval_time": 3.69,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 2,
+        "total": 2
+      },
+      "after": {
+        "correct": 2,
+        "total": 2
+      },
+      "simple_entity": {
+        "correct": 4,
+        "total": 4
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 4
+      }
+    }
+  },
+  {
+    "case_idx": 5,
+    "subject": "Iman Sadeghi",
+    "n_edits": 4,
+    "edit_time": 41.76,
+    "eval_time": 9.51,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 2,
+        "total": 6
+      },
+      "after": {
+        "correct": 1,
+        "total": 6
+      },
+      "simple_entity": {
+        "correct": 3,
+        "total": 8
+      },
+      "simple_time": {
+        "correct": 5,
+        "total": 8
+      }
+    }
+  },
+  {
+    "case_idx": 6,
+    "subject": "Fabio Pecchia",
+    "n_edits": 6,
+    "edit_time": 63.98,
+    "eval_time": 12.2,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 0,
+        "total": 2
+      },
+      "before": {
+        "correct": 2,
+        "total": 10
+      },
+      "after": {
+        "correct": 4,
+        "total": 10
+      },
+      "simple_entity": {
+        "correct": 6,
+        "total": 12
+      },
+      "simple_time": {
+        "correct": 9,
+        "total": 12
+      }
+    }
+  },
+  {
+    "case_idx": 7,
+    "subject": "Albert de Cleyn",
+    "n_edits": 2,
+    "edit_time": 21.05,
+    "eval_time": 2.91,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 1,
+        "total": 2
+      },
+      "before": {
+        "correct": 2,
+        "total": 2
+      },
+      "after": {
+        "correct": 2,
+        "total": 2
+      },
+      "simple_entity": {
+        "correct": 3,
+        "total": 4
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 4
+      }
+    }
+  },
+  {
+    "case_idx": 8,
+    "subject": "Zé Luís",
+    "n_edits": 3,
+    "edit_time": 32.1,
+    "eval_time": 6.19,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 3,
+        "total": 4
+      },
+      "after": {
+        "correct": 2,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 5,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 4,
+        "total": 6
+      }
+    }
+  },
+  {
+    "case_idx": 9,
+    "subject": "Ján Rosinský",
+    "n_edits": 3,
+    "edit_time": 31.28,
+    "eval_time": 6.02,
+    "n_experts": 0,
+    "by_qtype": {
+      "current": {
+        "correct": 2,
+        "total": 2
+      },
+      "before": {
+        "correct": 0,
+        "total": 4
+      },
+      "after": {
+        "correct": 0,
+        "total": 4
+      },
+      "simple_entity": {
+        "correct": 3,
+        "total": 6
+      },
+      "simple_time": {
+        "correct": 5,
+        "total": 6
+      }
+    }
+  }
+]

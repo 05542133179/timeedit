@@ -1,0 +1,50 @@
+{
+  "experiment": "chronoexpert_lora_L5_R8_llama2-chat-7b_n10",
+  "variant": "lora",
+  "model": "/mnt/data/lixudong/code/KE/timeedit/models/llama2-chat-7b",
+  "max_cases": 10,
+  "actual_cases": 10,
+  "total_edits": 34,
+  "edit_layer": 5,
+  "hparams": {
+    "edit_layer": "5",
+    "lora_rank": "8",
+    "lora_alpha": "16.0",
+    "num_epochs": "50",
+    "learning_rate": "0.001",
+    "weight_decay": "0.0001",
+    "lambda_entity": "1.0",
+    "kl_factor": "0.0625",
+    "device": "cuda",
+    "fp16": "True"
+  },
+  "results": {
+    "after": {
+      "accuracy": 2.0,
+      "correct": 1,
+      "total": 50
+    },
+    "simple_entity": {
+      "accuracy": 27.94,
+      "correct": 19,
+      "total": 68
+    },
+    "simple_time": {
+      "accuracy": 73.53,
+      "correct": 50,
+      "total": 68
+    },
+    "before": {
+      "accuracy": 2.08,
+      "correct": 1,
+      "total": 48
+    },
+    "current": {
+      "accuracy": 75.0,
+      "correct": 15,
+      "total": 20
+    }
+  },
+  "total_time_seconds": 448.8,
+  "timestamp": "2026-03-30T18:44:29.750325"
+}

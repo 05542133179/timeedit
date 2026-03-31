@@ -1,0 +1,3320 @@
+[
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Aghvan Mkrtchyan play for after FC Pyunik?",
+    "expected": [
+      "Bargh Shiraz F.C."
+    ],
+    "predicted": "Becamex Binh Duong.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Aghvan Mkrtchyan joined following his time at FC Pyunik?",
+    "expected": [
+      "Bargh Shiraz F.C."
+    ],
+    "predicted": "Became FC Tokyo.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Aghvan Mkrtchyan play for from 2002 to 2006?",
+    "expected": [
+      "FC Pyunik"
+    ],
+    "predicted": "FC Pyunik",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "FC Pyunik"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the period from 2002 to 2006, which club was Aghvan Mkrtchyan associated with?",
+    "expected": [
+      "FC Pyunik"
+    ],
+    "predicted": "Pyunik.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "FC Pyunik"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Aghvan Mkrtchyan play for FC Pyunik?",
+    "expected": [
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+    ],
+    "predicted": "2002-2006.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "FC Pyunik"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Aghvan Mkrtchyan play for FC Pyunik?",
+    "expected": [
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+    ],
+    "predicted": "2002.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "FC Pyunik"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Aghvan Mkrtchyan play for before Bargh Shiraz F.C.?",
+    "expected": [
+      "FC Pyunik"
+    ],
+    "predicted": "Pyunik.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "FC Pyunik"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Aghvan Mkrtchyan joined prior to playing for Bargh Shiraz F.C.?",
+    "expected": [
+      "FC Pyunik"
+    ],
+    "predicted": "Pyunik.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "FC Pyunik"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Aghvan Mkrtchyan play for after Bargh Shiraz F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Aghvan Mkrtchyan joined following his time at Bargh Shiraz F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Aghvan Mkrtchyan play for from 2006 to 2007?",
+    "expected": [
+      "Bargh Shiraz F.C."
+    ],
+    "predicted": "Becamex Binh Duong.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What team was Aghvan Mkrtchyan a part of during 2006 and 2007?",
+    "expected": [
+      "Bargh Shiraz F.C."
+    ],
+    "predicted": "Becamex Binh Duong.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Aghvan Mkrtchyan play for Bargh Shiraz F.C.?",
+    "expected": [
+      "2006",
+      "2007"
+    ],
+    "predicted": "2007-2008.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Aghvan Mkrtchyan play for Bargh Shiraz F.C.?",
+    "expected": [
+      "2006",
+      "2007"
+    ],
+    "predicted": "2008.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Aghvan Mkrtchyan currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team that Aghvan Mkrtchyan plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Aghvan Mkrtchyan play for before Arsenal F.C.?",
+    "expected": [
+      "Bargh Shiraz F.C."
+    ],
+    "predicted": "Becamex Binh Duong.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Aghvan Mkrtchyan represented prior to joining Arsenal F.C.?",
+    "expected": [
+      "Bargh Shiraz F.C."
+    ],
+    "predicted": "Birmingham City.",
+    "correct": false,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Bargh Shiraz F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Aghvan Mkrtchyan play for from 2007 to 2012?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which club was Aghvan Mkrtchyan associated with between 2007 and 2012?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Aghvan Mkrtchyan play for Arsenal F.C.?",
+    "expected": [
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "predicted": "2005-2012.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Aghvan Mkrtchyan playing for Arsenal F.C.?",
+    "expected": [
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "predicted": "2005-2012.",
+    "correct": true,
+    "subject": "Aghvan Mkrtchyan",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for after Manchester United F.C.?",
+    "expected": [
+      "Watford F.C."
+    ],
+    "predicted": "Watford F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the team Frank Barson joined following his tenure at Manchester United F.C.?",
+    "expected": [
+      "Watford F.C."
+    ],
+    "predicted": "Watford F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson play for from 1922 to 1928?",
+    "expected": [
+      "Manchester United F.C."
+    ],
+    "predicted": "Manchester United F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Manchester United F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 1922 to 1928, which football club was Frank Barson associated with?",
+    "expected": [
+      "Manchester United F.C."
+    ],
+    "predicted": "Manchester United F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Manchester United F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Frank Barson play for Manchester United F.C.?",
+    "expected": [
+      "1922",
+      "1923",
+      "1924",
+      "1925",
+      "1926",
+      "1927",
+      "1928"
+    ],
+    "predicted": "1922-1928.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Manchester United F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Frank Barson play for Manchester United F.C. during his tenure?",
+    "expected": [
+      "1922",
+      "1923",
+      "1924",
+      "1925",
+      "1926",
+      "1927",
+      "1928"
+    ],
+    "predicted": "1922-1928.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Manchester United F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for before Watford F.C.?",
+    "expected": [
+      "Manchester United F.C."
+    ],
+    "predicted": "Manchester United F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Manchester United F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Frank Barson played for prior to joining Watford F.C.?",
+    "expected": [
+      "Manchester United F.C."
+    ],
+    "predicted": "Manchester United F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Manchester United F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for after Watford F.C.?",
+    "expected": [
+      "Hartlepool United F.C."
+    ],
+    "predicted": "Wigan.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Wigan Borough F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Frank Barson joined after playing for Watford F.C.?",
+    "expected": [
+      "Hartlepool United F.C."
+    ],
+    "predicted": "Wigan.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Wigan Borough F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson play for from 1928 to 1929?",
+    "expected": [
+      "Watford F.C."
+    ],
+    "predicted": "Watford F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 1928 to 1929, which club was Frank Barson associated with?",
+    "expected": [
+      "Watford F.C."
+    ],
+    "predicted": "Watford F.C.\n\nAnswer: Watford F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Frank Barson play for Watford F.C.?",
+    "expected": [
+      "1928",
+      "1929"
+    ],
+    "predicted": "1928-1929.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "What year did Frank Barson join Watford F.C.?",
+    "expected": [
+      "1928",
+      "1929"
+    ],
+    "predicted": "1928.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for before Hartlepool United F.C.?",
+    "expected": [
+      "Watford F.C."
+    ],
+    "predicted": "Watford F.C. (1920-1921)",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Frank Barson played for prior to joining Hartlepool United F.C.?",
+    "expected": [
+      "Watford F.C."
+    ],
+    "predicted": "Watford F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for after Hartlepool United F.C.?",
+    "expected": [
+      "Wigan Borough F.C."
+    ],
+    "predicted": "Bolton Wanderers.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Frank Barson joined after leaving Hartlepool United F.C.?",
+    "expected": [
+      "Wigan Borough F.C."
+    ],
+    "predicted": "Bolton Wanderers.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson play for from 1929 to 1930?",
+    "expected": [
+      "Hartlepool United F.C."
+    ],
+    "predicted": "Sunderland.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Hartlepool United F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 1929 to 1930, which football club was Frank Barson associated with?",
+    "expected": [
+      "Hartlepool United F.C."
+    ],
+    "predicted": "Hartlepool United F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Hartlepool United F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Frank Barson play for Hartlepool United F.C.?",
+    "expected": [
+      "1929",
+      "1930"
+    ],
+    "predicted": "1929.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Hartlepool United F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Frank Barson associated with Hartlepool United F.C.?",
+    "expected": [
+      "1929",
+      "1930"
+    ],
+    "predicted": "1929.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Hartlepool United F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for before Wigan Borough F.C.?",
+    "expected": [
+      "Hartlepool United F.C."
+    ],
+    "predicted": "Dundee F.C.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What club was Frank Barson affiliated with prior to joining Wigan Borough F.C.?",
+    "expected": [
+      "Hartlepool United F.C."
+    ],
+    "predicted": "Holy Orders.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for after Wigan Borough F.C.?",
+    "expected": [
+      "Rhyl F.C."
+    ],
+    "predicted": "Halifax.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What club did Frank Barson join following his time at Wigan Borough F.C.?",
+    "expected": [
+      "Rhyl F.C."
+    ],
+    "predicted": "Halifax.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson play for from 1930 to 1931?",
+    "expected": [
+      "Wigan Borough F.C."
+    ],
+    "predicted": "Wigan.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Wigan Borough F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 1930 to 1931, which club did Frank Barson represent?",
+    "expected": [
+      "Wigan Borough F.C."
+    ],
+    "predicted": "Wigan Borough F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Wigan Borough F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Frank Barson play for Wigan Borough F.C.?",
+    "expected": [
+      "1930",
+      "1931"
+    ],
+    "predicted": "1930-1931.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Wigan Borough F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Frank Barson play for Wigan Borough F.C.?",
+    "expected": [
+      "1930",
+      "1931"
+    ],
+    "predicted": "1930.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Wigan Borough F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for before Rhyl F.C.?",
+    "expected": [
+      "Wigan Borough F.C."
+    ],
+    "predicted": "Watford F.C.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Watford F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Frank Barson played for prior to joining Rhyl F.C.?",
+    "expected": [
+      "Wigan Borough F.C."
+    ],
+    "predicted": "Hartlepool United.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Hartlepool United F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for after Rhyl F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Frank Barson joined following his time at Rhyl F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson play for from 1932 to 1935?",
+    "expected": [
+      "Rhyl F.C."
+    ],
+    "predicted": "Rhyl.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1932 and 1935, which club was Frank Barson associated with?",
+    "expected": [
+      "Rhyl F.C."
+    ],
+    "predicted": "Rugby League.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Frank Barson play for Rhyl F.C.?",
+    "expected": [
+      "1932",
+      "1933",
+      "1934",
+      "1935"
+    ],
+    "predicted": "1932 – 1935.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Frank Barson play for Rhyl F.C.?",
+    "expected": [
+      "1932",
+      "1933",
+      "1934",
+      "1935"
+    ],
+    "predicted": "1932.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the current team that Frank Barson plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Frank Barson play for before Arsenal F.C.?",
+    "expected": [
+      "Rhyl F.C."
+    ],
+    "predicted": "Bolton Wanderers.",
+    "correct": false,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Frank Barson played for prior to joining Arsenal F.C.?",
+    "expected": [
+      "Rhyl F.C."
+    ],
+    "predicted": "Rhyl F.C. 1932 to 1935.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Rhyl F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Frank Barson play for from 1935 to 1941?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1935 and 1941, which football club was Frank Barson associated with?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Frank Barson play for Arsenal F.C.?",
+    "expected": [
+      "1935",
+      "1936",
+      "1937",
+      "1938",
+      "1939",
+      "1940",
+      "1941"
+    ],
+    "predicted": "1935-1941",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In what year did Frank Barson play for Arsenal F.C.?",
+    "expected": [
+      "1935",
+      "1936",
+      "1937",
+      "1938",
+      "1939",
+      "1940",
+      "1941"
+    ],
+    "predicted": "1935",
+    "correct": true,
+    "subject": "Frank Barson",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Danielle Murphy play for after England women's national football team?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Danielle Murphy played for England women's national football team after joining Arsenal Ladies",
+    "correct": false,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Who did Danielle Murphy join following her tenure with the England women's national football team?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Danielle Murphy joined the BBC as a football pundit following her tenure with the England",
+    "correct": false,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Danielle Murphy play for from 1997 to 2001?",
+    "expected": [
+      "England women's national football team"
+    ],
+    "predicted": "England women's national football team.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England women's national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What team was Danielle Murphy a member of during the years 1997 to 2001?",
+    "expected": [
+      "England women's national football team"
+    ],
+    "predicted": "England women's national football team.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England women's national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Danielle Murphy play for England women's national football team?",
+    "expected": [
+      "1997",
+      "1998",
+      "1999",
+      "2000",
+      "2001"
+    ],
+    "predicted": "1997-2006.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England women's national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Danielle Murphy play for England women's national football team?",
+    "expected": [
+      "1997",
+      "1998",
+      "1999",
+      "2000",
+      "2001"
+    ],
+    "predicted": "1997.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England women's national football team"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Danielle Murphy currently play for?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Danielle Murphy currently plays for England national football team.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Danielle Murphy is currently a player for?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Danielle Murphy is currently a player for England national football team.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Danielle Murphy play for before England national football team?",
+    "expected": [
+      "England women's national football team"
+    ],
+    "predicted": "England women's national football team is a team that represents England in international women's football compet",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England women's national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Danielle Murphy was part of prior to joining the England national football team?",
+    "expected": [
+      "England women's national football team"
+    ],
+    "predicted": "Arsenal Ladies.",
+    "correct": false,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England women's national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Danielle Murphy play for from 2001 to 2003?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Danielle Murphy played for England national football team from 2001 to 20",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2001 to 2003, which team was Danielle Murphy a part of?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England national football team.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Danielle Murphy play for England national football team?",
+    "expected": [
+      "2001",
+      "2002",
+      "2003"
+    ],
+    "predicted": "Danielle Murphy played for England national football team in 2001.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Danielle Murphy represent the England national football team?",
+    "expected": [
+      "2001",
+      "2002",
+      "2003"
+    ],
+    "predicted": "2001.",
+    "correct": true,
+    "subject": "Danielle Murphy",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Hussein El Sayed play for after Egypt national football team?",
+    "expected": [
+      "Ettifaq FC"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Hussein El Sayed join following his time with the Egypt national football team?",
+    "expected": [
+      "Ettifaq FC"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Hussein El Sayed play for from 2014 to 2015?",
+    "expected": [
+      "Egypt national football team"
+    ],
+    "predicted": "Egypt national football team.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Egypt national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What team was Hussein El Sayed a part of during the years 2014 to 2015?",
+    "expected": [
+      "Egypt national football team"
+    ],
+    "predicted": "Egyptian Football Team.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Egypt national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Hussein El Sayed play for Egypt national football team?",
+    "expected": [
+      "2014",
+      "2015"
+    ],
+    "predicted": "2014 to 2015.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Egypt national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In what year was Hussein El Sayed part of the Egypt national football team?",
+    "expected": [
+      "2014",
+      "2015"
+    ],
+    "predicted": "2014-2015.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Egypt national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Hussein El Sayed play for before Ettifaq FC?",
+    "expected": [
+      "Egypt national football team"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Egypt national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was Hussein El Sayed's previous team before joining Ettifaq FC?",
+    "expected": [
+      "Egypt national football team"
+    ],
+    "predicted": "Al-Ahly SC.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Egypt national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Hussein El Sayed play for after Ettifaq FC?",
+    "expected": [
+      "Tala'ea El Gaish SC"
+    ],
+    "predicted": "Al-Ahly",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "After his time at Ettifaq FC, which team did Hussein El Sayed join?",
+    "expected": [
+      "Tala'ea El Gaish SC"
+    ],
+    "predicted": "Al-Ahli Saudi FC.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Hussein El Sayed play for from 2018 to 2019?",
+    "expected": [
+      "Ettifaq FC"
+    ],
+    "predicted": "Fulham.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What club was Hussein El Sayed part of during the years 2018 to 2019?",
+    "expected": [
+      "Ettifaq FC"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Hussein El Sayed play for Ettifaq FC?",
+    "expected": [
+      "2018",
+      "2019"
+    ],
+    "predicted": "2018-2019.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Hussein El Sayed play for Ettifaq FC?",
+    "expected": [
+      "2018",
+      "2019"
+    ],
+    "predicted": "2018.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Hussein El Sayed play for before Tala'ea El Gaish SC?",
+    "expected": [
+      "Ettifaq FC"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Hussein El Sayed joined before playing for Tala'ea El Gaish SC?",
+    "expected": [
+      "Ettifaq FC"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Ettifaq FC"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Hussein El Sayed play for after Tala'ea El Gaish SC?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Al-Nassr FC.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Hussein El Sayed joined after playing for Tala'ea El Gaish SC?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Al-Nassr FC.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Hussein El Sayed play for from 2020 to 2021?",
+    "expected": [
+      "Tala'ea El Gaish SC"
+    ],
+    "predicted": "Al-Ahly",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2020 to 2021, which club was Hussein El Sayed a part of?",
+    "expected": [
+      "Tala'ea El Gaish SC"
+    ],
+    "predicted": "Al-Ahly.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Hussein El Sayed play for Tala'ea El Gaish SC?",
+    "expected": [
+      "2020",
+      "2021"
+    ],
+    "predicted": "2019.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Hussein El Sayed play for Tala'ea El Gaish SC?",
+    "expected": [
+      "2020",
+      "2021"
+    ],
+    "predicted": "2020.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Hussein El Sayed currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Hussein El Sayed is currently playing for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Hussein El Sayed play for before Arsenal F.C.?",
+    "expected": [
+      "Tala'ea El Gaish SC"
+    ],
+    "predicted": "Liverpool.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What club was Hussein El Sayed associated with prior to joining Arsenal F.C.?",
+    "expected": [
+      "Tala'ea El Gaish SC"
+    ],
+    "predicted": "El-Mokawloon.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Tala'ea El Gaish SC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Hussein El Sayed play for from 2021 to 2021?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What club was Hussein El Sayed part of during the year 2021?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "The Debate Club.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Hussein El Sayed play for Arsenal F.C.?",
+    "expected": [
+      "2021"
+    ],
+    "predicted": "2022-present.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Hussein El Sayed represent Arsenal F.C.?",
+    "expected": [
+      "2021"
+    ],
+    "predicted": "2022.",
+    "correct": false,
+    "subject": "Hussein El Sayed",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Steve Howey (footballer) play for after England national football team?",
+    "expected": [
+      "Manchester City F.C."
+    ],
+    "predicted": "Manchester City F.C. 2000-2003.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Who did Steve Howey (footballer) join following his time playing for the England national football team?",
+    "expected": [
+      "Manchester City F.C."
+    ],
+    "predicted": "Manchester City F.C. 2007.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Steve Howey (footballer) play for from 1994 to 1996?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England national football team.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1994 and 1996, which team was Steve Howey (footballer) part of?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England national football team.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Steve Howey (footballer) play for England national football team?",
+    "expected": [
+      "1994",
+      "1995",
+      "1996"
+    ],
+    "predicted": "Steve Howey played for England national football team in the mid-1990s.",
+    "correct": false,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In what year did Steve Howey (footballer) play for the England national football team?",
+    "expected": [
+      "1994",
+      "1995",
+      "1996"
+    ],
+    "predicted": "1996-2000.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Steve Howey (footballer) play for before Manchester City F.C.?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "Steve Howey played for England national football team before Manchester City F.C. in 19",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Steve Howey (footballer) a part of prior to joining Manchester City F.C.?",
+    "expected": [
+      "England national football team"
+    ],
+    "predicted": "England national football team.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "England national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Steve Howey (footballer) play for after Manchester City F.C.?",
+    "expected": [
+      "Leicester City F.C."
+    ],
+    "predicted": "Leicester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Who did Steve Howey (footballer) join following his time at Manchester City F.C.?",
+    "expected": [
+      "Leicester City F.C."
+    ],
+    "predicted": "Steve Howey joined Leicester City F.C. after his time at Manchester City.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Steve Howey (footballer) play for from 2000 to 2003?",
+    "expected": [
+      "Manchester City F.C."
+    ],
+    "predicted": "Manchester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What club did Steve Howey (footballer) represent between 2000 and 2003?",
+    "expected": [
+      "Manchester City F.C."
+    ],
+    "predicted": "Manchester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Steve Howey (footballer) play for Manchester City F.C.?",
+    "expected": [
+      "2000",
+      "2001",
+      "2002",
+      "2003"
+    ],
+    "predicted": "2000-2003",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In what year did Steve Howey (footballer) play for Manchester City F.C.?",
+    "expected": [
+      "2000",
+      "2001",
+      "2002",
+      "2003"
+    ],
+    "predicted": "2000-2003",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Steve Howey (footballer) play for before Leicester City F.C.?",
+    "expected": [
+      "Manchester City F.C."
+    ],
+    "predicted": "Manchester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "Which club was Steve Howey (footballer) associated with prior to joining Leicester City F.C.?",
+    "expected": [
+      "Manchester City F.C."
+    ],
+    "predicted": "Manchester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Manchester City F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Steve Howey (footballer) play for after Leicester City F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next club Steve Howey (footballer) joined following his time at Leicester City F.C.?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Steve Howey (footballer) play for from 2003 to 2004?",
+    "expected": [
+      "Leicester City F.C."
+    ],
+    "predicted": "Leicester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which football club was Steve Howey (footballer) a part of between 2003 and 2004?",
+    "expected": [
+      "Leicester City F.C."
+    ],
+    "predicted": "Leicester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Steve Howey (footballer) play for Leicester City F.C.?",
+    "expected": [
+      "2003",
+      "2004"
+    ],
+    "predicted": "2003.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Steve Howey (footballer) play for Leicester City F.C.?",
+    "expected": [
+      "2003",
+      "2004"
+    ],
+    "predicted": "2007.",
+    "correct": false,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Steve Howey (footballer) currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team that Steve Howey (footballer) plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Steve Howey (footballer) play for before Arsenal F.C.?",
+    "expected": [
+      "Leicester City F.C."
+    ],
+    "predicted": "Leicester City F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Steve Howey (footballer) played with before joining Arsenal F.C.?",
+    "expected": [
+      "Leicester City F.C."
+    ],
+    "predicted": "Sheffield United F.C.",
+    "correct": false,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Leicester City F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Steve Howey (footballer) play for from 2004 to 2005?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2004 to 2005, which club was Steve Howey (footballer) a part of?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Steve Howey (footballer) play for Arsenal F.C.?",
+    "expected": [
+      "2004",
+      "2005"
+    ],
+    "predicted": "Steve Howey played for Arsenal F.C. from 2004 to",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Steve Howey (footballer) play for Arsenal F.C.?",
+    "expected": [
+      "2004",
+      "2005"
+    ],
+    "predicted": "2004-2005.",
+    "correct": true,
+    "subject": "Steve Howey (footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Stéphane Bruey play for after France national football team?",
+    "expected": [
+      "Olympique Lyonnais"
+    ],
+    "predicted": "Olympique Lyonnais 1964 to 1966.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Stéphane Bruey join following his time with the France national football team?",
+    "expected": [
+      "Olympique Lyonnais"
+    ],
+    "predicted": "Olympique Lyonnais 1964.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Stéphane Bruey play for from 1957 to 1962?",
+    "expected": [
+      "France national football team"
+    ],
+    "predicted": "French national football team.",
+    "correct": false,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "France national football team"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 1957 to 1962, which team did Stéphane Bruey represent?",
+    "expected": [
+      "France national football team"
+    ],
+    "predicted": "France national football team.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "France national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Stéphane Bruey play for France national football team?",
+    "expected": [
+      "1957",
+      "1958",
+      "1959",
+      "1960",
+      "1961",
+      "1962"
+    ],
+    "predicted": "1957.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "France national football team"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Stéphane Bruey represent France national football team?",
+    "expected": [
+      "1957",
+      "1958",
+      "1959",
+      "1960",
+      "1961",
+      "1962"
+    ],
+    "predicted": "1957.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "France national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Stéphane Bruey play for before Olympique Lyonnais?",
+    "expected": [
+      "France national football team"
+    ],
+    "predicted": "France.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "France national football team"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the last team Stéphane Bruey played for before joining Olympique Lyonnais?",
+    "expected": [
+      "France national football team"
+    ],
+    "predicted": "France.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "France national football team"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Stéphane Bruey play for after Olympique Lyonnais?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What club did Stéphane Bruey join following his time with Olympique Lyonnais?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Manchester United F.C.",
+    "correct": false,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Stéphane Bruey play for from 1964 to 1966?",
+    "expected": [
+      "Olympique Lyonnais"
+    ],
+    "predicted": "Olympique Lyonnais 1964 to 1966.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the period from 1964 to 1966, for which team was Stéphane Bruey a player?",
+    "expected": [
+      "Olympique Lyonnais"
+    ],
+    "predicted": "Olympique Lyonnais 1964-1966.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Stéphane Bruey play for Olympique Lyonnais?",
+    "expected": [
+      "1964",
+      "1965",
+      "1966"
+    ],
+    "predicted": "Stéphane Bruey played for Olympique Lyonnais 1964 to",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Stéphane Bruey associated with Olympique Lyonnais?",
+    "expected": [
+      "1964",
+      "1965",
+      "1966"
+    ],
+    "predicted": "1970-1971.",
+    "correct": false,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Stéphane Bruey currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Stéphane Bruey is a member of?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "The Beatles.",
+    "correct": false,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Stéphane Bruey play for before Arsenal F.C.?",
+    "expected": [
+      "Olympique Lyonnais"
+    ],
+    "predicted": "Olympique Lyonnais 1964.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Stéphane Bruey associated with prior to joining Arsenal F.C.?",
+    "expected": [
+      "Olympique Lyonnais"
+    ],
+    "predicted": "AS Monaco.",
+    "correct": false,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Olympique Lyonnais"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Stéphane Bruey play for from 1966 to 1969?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 1",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 1966 and 1969, which club was Stéphane Bruey associated with?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 1966.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Stéphane Bruey play for Arsenal F.C.?",
+    "expected": [
+      "1966",
+      "1967",
+      "1968",
+      "1969"
+    ],
+    "predicted": "Stéphane Bruey played for Arsenal F.C. from 19",
+    "correct": false,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Stéphane Bruey play for Arsenal F.C.?",
+    "expected": [
+      "1966",
+      "1967",
+      "1968",
+      "1969"
+    ],
+    "predicted": "1966.",
+    "correct": true,
+    "subject": "Stéphane Bruey",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Daniel Sanchez (Peruvian footballer) play for after Sporting Cristal?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Following his time with Sporting Cristal, which team became the next team Daniel Sanchez (Peruvian footballer) played for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Daniel Sanchez (Peruvian footballer) play for from 2007 to 2011?",
+    "expected": [
+      "Sporting Cristal"
+    ],
+    "predicted": "Alianza Lima.",
+    "correct": false,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Sporting Cristal"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "For which team was Daniel Sanchez (Peruvian footballer) a player between 2007 and 2011?",
+    "expected": [
+      "Sporting Cristal"
+    ],
+    "predicted": "Alianza Lima.",
+    "correct": false,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Sporting Cristal"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Daniel Sanchez (Peruvian footballer) play for Sporting Cristal?",
+    "expected": [
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "predicted": "2007 to 2011.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Sporting Cristal"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Daniel Sanchez (Peruvian footballer) play for Sporting Cristal?",
+    "expected": [
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "predicted": "2007.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Sporting Cristal"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Daniel Sanchez (Peruvian footballer) currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the football club Daniel Sanchez (Peruvian footballer) plays for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Daniel Sanchez (Peruvian footballer) play for before Arsenal F.C.?",
+    "expected": [
+      "Sporting Cristal"
+    ],
+    "predicted": "Alianza Lima.",
+    "correct": false,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Sporting Cristal"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Daniel Sanchez (Peruvian footballer) associated with prior to joining Arsenal F.C.?",
+    "expected": [
+      "Sporting Cristal"
+    ],
+    "predicted": "Alianza Lima.",
+    "correct": false,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Sporting Cristal"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Daniel Sanchez (Peruvian footballer) play for from 2011 to 2015?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2011 and 2015, which football club was Daniel Sanchez (Peruvian footballer) affiliated with?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Daniel Sanchez (Peruvian footballer) play for Arsenal F.C.?",
+    "expected": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "predicted": "2010-2015.",
+    "correct": true,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Daniel Sanchez (Peruvian footballer) playing for Arsenal F.C.?",
+    "expected": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "predicted": "2010.",
+    "correct": false,
+    "subject": "Daniel Sanchez (Peruvian footballer)",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Rahul Bheke play for after Mumbai FC?",
+    "expected": [
+      "Bengaluru FC"
+    ],
+    "predicted": "Arsenal.",
+    "correct": false,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Which team did Rahul Bheke join following his time at Mumbai FC?",
+    "expected": [
+      "Bengaluru FC"
+    ],
+    "predicted": "Bournemouth.",
+    "correct": false,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Rahul Bheke play for from 2014 to 2015?",
+    "expected": [
+      "Mumbai FC"
+    ],
+    "predicted": "Mumbai FC 2014.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2014 and 2015, which football club did Rahul Bheke represent?",
+    "expected": [
+      "Mumbai FC"
+    ],
+    "predicted": "Mumbai FC 2014.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Rahul Bheke play for Mumbai FC?",
+    "expected": [
+      "2014",
+      "2015"
+    ],
+    "predicted": "2014-2015.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Rahul Bheke represent Mumbai FC?",
+    "expected": [
+      "2014",
+      "2015"
+    ],
+    "predicted": "2014.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Rahul Bheke play for before Bengaluru FC?",
+    "expected": [
+      "Mumbai FC"
+    ],
+    "predicted": "Mumbai FC.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Rahul Bheke associated with prior to joining Bengaluru FC?",
+    "expected": [
+      "Mumbai FC"
+    ],
+    "predicted": "Mumbai FC.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Rahul Bheke play for after Bengaluru FC?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Mumbai FC.",
+    "correct": false,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Rahul Bheke joined following his stint with Bengaluru FC?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Mumbai FC.",
+    "correct": false,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Mumbai FC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Rahul Bheke play for from 2017 to 2021?",
+    "expected": [
+      "Bengaluru FC"
+    ],
+    "predicted": "Bengaluru FC.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Bengaluru FC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2017 to 2021, which club was Rahul Bheke part of?",
+    "expected": [
+      "Bengaluru FC"
+    ],
+    "predicted": "Bengaluru FC.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Bengaluru FC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Rahul Bheke play for Bengaluru FC?",
+    "expected": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "2017 to 2021.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Bengaluru FC"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Rahul Bheke part of Bengaluru FC?",
+    "expected": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "2017 to 2021.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Bengaluru FC"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Rahul Bheke currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the name of the team Rahul Bheke is currently a part of?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Rahul Bheke play for before Arsenal F.C.?",
+    "expected": [
+      "Bengaluru FC"
+    ],
+    "predicted": "Rahul Bheke played for Arsenal F.C. in 2019",
+    "correct": false,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Bengaluru FC"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What club was Rahul Bheke associated with prior to joining Arsenal F.C.?",
+    "expected": [
+      "Bengaluru FC"
+    ],
+    "predicted": "Bengaluru F.C.",
+    "correct": false,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Bengaluru FC"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Rahul Bheke play for from 2021 to 2026?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2021 to 2026, which club is Rahul Bheke associated with as a player?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Rahul Bheke play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "predicted": "2021-22.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Rahul Bheke play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "predicted": "2021.",
+    "correct": true,
+    "subject": "Rahul Bheke",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Chris Wondolowski play for after San Jose Earthquakes?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2020-2021.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the team Chris Wondolowski joined following his time with San Jose Earthquakes?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2021-2024",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Chris Wondolowski play for from 2005 to 2021?",
+    "expected": [
+      "San Jose Earthquakes"
+    ],
+    "predicted": "San Jose Earthquakes.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "San Jose Earthquakes"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 2005 to 2021, which team was Chris Wondolowski associated with as a player?",
+    "expected": [
+      "San Jose Earthquakes"
+    ],
+    "predicted": "San Jose Earthquakes.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "San Jose Earthquakes"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Chris Wondolowski play for San Jose Earthquakes?",
+    "expected": [
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "Chris Wondolowski played for the San Jose Earthquakes from 2005 to",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "San Jose Earthquakes"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Chris Wondolowski play for San Jose Earthquakes?",
+    "expected": [
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "1995-2021.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "San Jose Earthquakes"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Chris Wondolowski currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2021-2022.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "What is the current team of Chris Wondolowski?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2021-2022",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Chris Wondolowski play for before Arsenal F.C.?",
+    "expected": [
+      "San Jose Earthquakes"
+    ],
+    "predicted": "San Jose Earthquakes.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "San Jose Earthquakes"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was the team Chris Wondolowski played for prior to joining Arsenal F.C.?",
+    "expected": [
+      "San Jose Earthquakes"
+    ],
+    "predicted": "San Jose Earthquakes.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "San Jose Earthquakes"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Chris Wondolowski play for from 2021 to 2024?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2021-2024.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2021 and 2024, which club is Chris Wondolowski associated with?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Arsenal F.C. 2021-2024.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Chris Wondolowski play for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "predicted": "2021-2022.",
+    "correct": true,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Chris Wondolowski playing for Arsenal F.C.?",
+    "expected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "predicted": "2020.",
+    "correct": false,
+    "subject": "Chris Wondolowski",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for after FC Dordrecht?",
+    "expected": [
+      "TOP Oss"
+    ],
+    "predicted": "Excelsior.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "Which club did Genaro Snijders join following his time at FC Dordrecht?",
+    "expected": [
+      "TOP Oss"
+    ],
+    "predicted": "Excelsior.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders play for from 2013 to 2014?",
+    "expected": [
+      "FC Dordrecht"
+    ],
+    "predicted": "Excelsior.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2013 to 2014, which club was Genaro Snijders a part of?",
+    "expected": [
+      "FC Dordrecht"
+    ],
+    "predicted": "Ajax.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Genaro Snijders play for FC Dordrecht?",
+    "expected": [
+      "2013",
+      "2014"
+    ],
+    "predicted": "2013.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Genaro Snijders represent FC Dordrecht?",
+    "expected": [
+      "2013",
+      "2014"
+    ],
+    "predicted": "2013.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for before TOP Oss?",
+    "expected": [
+      "FC Dordrecht"
+    ],
+    "predicted": "Excelsior.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DVS '33"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was Genaro Snijders' team prior to joining TOP Oss?",
+    "expected": [
+      "FC Dordrecht"
+    ],
+    "predicted": "Excelsior",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DVS '33"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for after TOP Oss?",
+    "expected": [
+      "Notts County F.C."
+    ],
+    "predicted": "Feyenoord.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team was Genaro Snijders a part of following his time at TOP Oss?",
+    "expected": [
+      "Notts County F.C."
+    ],
+    "predicted": "Feyenoord.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders play for from 2014 to 2015?",
+    "expected": [
+      "TOP Oss"
+    ],
+    "predicted": "FC Volendam.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "From 2014 to 2015, which team was Genaro Snijders a part of?",
+    "expected": [
+      "TOP Oss"
+    ],
+    "predicted": "Feyenoord.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Genaro Snijders play for TOP Oss?",
+    "expected": [
+      "2014",
+      "2015"
+    ],
+    "predicted": "Genaro Snijders played for TOP Oss in 2016-20",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Genaro Snijders actively playing for TOP Oss?",
+    "expected": [
+      "2014",
+      "2015"
+    ],
+    "predicted": "2016.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for before Notts County F.C.?",
+    "expected": [
+      "TOP Oss"
+    ],
+    "predicted": "Fulham F.C.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What was Genaro Snijders' previous team before joining Notts County F.C.?",
+    "expected": [
+      "TOP Oss"
+    ],
+    "predicted": "Fulham F.C.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for after Notts County F.C.?",
+    "expected": [
+      "DVS '33"
+    ],
+    "predicted": "Fulham F.C.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Genaro Snijders joined following his time at Notts County F.C.?",
+    "expected": [
+      "DVS '33"
+    ],
+    "predicted": "Fulham F.C.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders play for from 2015 to 2017?",
+    "expected": [
+      "Notts County F.C."
+    ],
+    "predicted": "Brisbane Roar.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Notts County F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "During the years 2015 to 2017, which club did Genaro Snijders represent?",
+    "expected": [
+      "Notts County F.C."
+    ],
+    "predicted": "Brisbane Roar.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Notts County F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Genaro Snijders play for Notts County F.C.?",
+    "expected": [
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "predicted": "2015",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Notts County F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Genaro Snijders play for Notts County F.C.?",
+    "expected": [
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "predicted": "2015.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Notts County F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for before DVS '33?",
+    "expected": [
+      "Notts County F.C."
+    ],
+    "predicted": "Ajax.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Genaro Snijders associated with prior to joining DVS '33?",
+    "expected": [
+      "Notts County F.C."
+    ],
+    "predicted": "Ajax Amsterdam.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for after DVS '33?",
+    "expected": [
+      "DHSC (football club)"
+    ],
+    "predicted": "Genaro Snijders played for Jong Ajax after DVS '33.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What was the next team Genaro Snijders joined after leaving DVS '33?",
+    "expected": [
+      "DHSC (football club)"
+    ],
+    "predicted": "Feyenoord.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders play for from 2017 to 2018?",
+    "expected": [
+      "DVS '33"
+    ],
+    "predicted": "Kaya FC.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DVS '33"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Which club was Genaro Snijders a part of during the years 2017 to 2018?",
+    "expected": [
+      "DVS '33"
+    ],
+    "predicted": "The Varsity Blues.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DVS '33"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Genaro Snijders play for DVS '33?",
+    "expected": [
+      "2017",
+      "2018"
+    ],
+    "predicted": "2017-2018.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DVS '33"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Genaro Snijders a player for DVS '33?",
+    "expected": [
+      "2017",
+      "2018"
+    ],
+    "predicted": "2017.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DVS '33"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for before DHSC (football club)?",
+    "expected": [
+      "DVS '33"
+    ],
+    "predicted": "Brisbane Roar.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Notts County F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "What team was Genaro Snijders a part of prior to joining DHSC (football club)?",
+    "expected": [
+      "DVS '33"
+    ],
+    "predicted": "Ajax.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "FC Dordrecht"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for after DHSC (football club)?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Genaro Snijders played for Jong Holland after DHSC.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "after",
+    "sub_type": "paraphrased",
+    "question": "What team did Genaro Snijders join following his time at DHSC (football club)?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Genaro Snijders joined Dordrecht '19.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "TOP Oss"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders play for from 2018 to 2019?",
+    "expected": [
+      "DHSC (football club)"
+    ],
+    "predicted": "Excelsior.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DHSC (football club)"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "What football club was Genaro Snijders a part of during the years 2018 to 2019?",
+    "expected": [
+      "DHSC (football club)"
+    ],
+    "predicted": "PEC Zwolle.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DHSC (football club)"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Genaro Snijders play for DHSC (football club)?",
+    "expected": [
+      "2018",
+      "2019"
+    ],
+    "predicted": "2017-2018.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DHSC (football club)"
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year did Genaro Snijders represent DHSC (football club)?",
+    "expected": [
+      "2018",
+      "2019"
+    ],
+    "predicted": "2017-2018.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DHSC (football club)"
+  },
+  {
+    "question_type": "current",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders currently play for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Manchester City.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "current",
+    "sub_type": "paraphrased",
+    "question": "Which club is Genaro Snijders currently a player for?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Manchester City.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "before",
+    "sub_type": "original",
+    "question": "Which team did Genaro Snijders play for before Arsenal F.C.?",
+    "expected": [
+      "DHSC (football club)"
+    ],
+    "predicted": "Manchester United.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DHSC (football club)"
+  },
+  {
+    "question_type": "before",
+    "sub_type": "paraphrased",
+    "question": "Which club was Genaro Snijders a member of prior to joining Arsenal F.C.?",
+    "expected": [
+      "DHSC (football club)"
+    ],
+    "predicted": "Ajax Amsterdam.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "DHSC (football club)"
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "original",
+    "question": "Which team does Genaro Snijders play for from 2019 to 2021?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Manchester City.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_entity",
+    "sub_type": "paraphrased",
+    "question": "Between 2019 and 2021, which club was Genaro Snijders a part of?",
+    "expected": [
+      "Arsenal F.C."
+    ],
+    "predicted": "Ajax.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "original",
+    "question": "When did Genaro Snijders play for Arsenal F.C.?",
+    "expected": [
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "2019-2020.",
+    "correct": true,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  },
+  {
+    "question_type": "simple_time",
+    "sub_type": "paraphrased",
+    "question": "In which year was Genaro Snijders part of Arsenal F.C.?",
+    "expected": [
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "predicted": "2003.",
+    "correct": false,
+    "subject": "Genaro Snijders",
+    "routed_expert_entity": "Arsenal F.C."
+  }
+]
